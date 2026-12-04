@@ -21,7 +21,7 @@ const HeaderOne = () => {
                                         </li>
 
                                         <li className="list-inline-item">
-                                            <span className="text-color me-2"><i className="fa fa-envelope"></i></span><a href="malito:hello@edumel.com"> hello@edumel.com</a>
+                                            <span className="text-color me-2"><i className="fa fa-envelope"></i></span><a href="mailto:hamza.boutlih@gmail.com">hamza.boutlih@gmail.com</a>
                                         </li>
                                     </ul>
                                 </div>

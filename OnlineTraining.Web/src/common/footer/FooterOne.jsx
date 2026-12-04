@@ -15,8 +15,7 @@ const FooterOne = () => {
                                         <img src="assets/images/logo-white.png" alt="" className="img-fluid"/>
                                     </div>
                                     
-                                    <p className="mt-4">Edumel is a Bootstrap Template for online courses
-                                        education websites support multiple courses</p>
+                                    <p className="mt-4">LearnFlow helps learners build practical skills through flexible online courses.</p>
 
                                     <div className="footer-socials mt-5">
                                         <span className="me-2">Connect :</span>
@@ -69,7 +68,7 @@ const FooterOne = () => {
                                     <h5 className="widget-title">Address</h5>
                                     <ul className="list-unstyled footer-links">
                                         <li><Link to="#">+0800 327 8534</Link></li>
-                                        <li><Link to="#">support@edumel.com</Link></li>
+                                        <li><a href="mailto:hamza.boutlih@gmail.com">hamza.boutlih@gmail.com</a></li>
                                         <li><Link to="#">123 Fifth Floor East 26th Street,New York, NY 10011</Link></li>
                                     </ul>
                                 </div>
@@ -82,7 +81,7 @@ const FooterOne = () => {
                     <div className="container">
                         <div className="row align-items-center">
                             <div className="col-xl-6 col-sm-12 col-lg-6">
-                                <p className="mb-0 copyright text-sm-center text-lg-start">© 2023 Edumel All rights reserved by <a href="https://themeturn.com" rel="nofollow">Pxelcode</a> </p>
+                                <p className="mb-0 copyright text-sm-center text-lg-start">© 2024 LearnFlow. All rights reserved.</p>
                             </div>
 
                             <div className="col-xl-6 col-sm-12 col-lg-6">

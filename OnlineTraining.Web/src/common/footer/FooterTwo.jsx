@@ -14,8 +14,7 @@ const FooterTwo = () => {
                                 <img src="assets/images/logo-white.png" alt="" className="img-fluid"/>
                             </div>
                             <div className="widget footer-widget mb-5 mb-lg-0">				
-                                <p>Edumel is a Bootstrap Template for online courses
-                                    education websites support multiple courses</p>
+                                <p>LearnFlow helps learners build practical skills through flexible online courses.</p>
                             </div>
                         </div>
 
@@ -78,7 +77,7 @@ const FooterTwo = () => {
                 <div className="container">
                     <div className="row align-items-center">
                         <div className="col-xl-6 col-sm-12 col-lg-6">
-                            <p className="mb-0 copyright text-sm-center text-lg-start">© 2023 Edumel All rights reserved by <Link to="https://themeturn.com" rel="nofollow">Pxelcode</Link> </p>
+                            <p className="mb-0 copyright text-sm-center text-lg-start">© 2024 LearnFlow. All rights reserved.</p>
                         </div>
                         <div className="col-xl-6 col-sm-12 col-lg-6">
                             <div className="footer-btm-links text-start text-sm-center text-lg-end">
